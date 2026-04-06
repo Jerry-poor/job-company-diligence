@@ -1,91 +1,62 @@
-# Source Checklist
+# Source Checklist — 信息速查版
 
-Use this checklist to avoid blind spots. Not every source type will exist for every company.
+## 必查（一次并行搜索，全部同时发出）
 
-## Core Company Facts
+### A. 基本情报 & 融资
+- 天眼查 / 企查查：成立时间、注册资本、参保人数、股东结构、法定代表人
+- Crunchbase / ITjuzi / 鲸准：融资轮次、投资方、金额
 
-- Official website: about, company, newsroom, careers
-- Regulator or exchange filings if public
-- Crunchbase, PitchBook, Tracxn, CB Insights, ITjuzi, Qichacha, Tianyancha, LinkedIn company page
-- Wikipedia only for orientation, not as the final authority
+### B. 商业模式 & 市场
+- 官方网站（about / product / pricing 页）
+- 同赛道竞品对比 / 行业分析报告
 
-## Market Position and Business Model
+### C. 成长信号
+- 营收 / ARR / GMV：新闻稿、创始人采访、融资报道中的业务体量描述
+- 团队规模：LinkedIn 公司页员工数、Growjo 估算
+- 产品扩张：官网更新、GitHub 活跃度、媒体报道（过去 24 个月）
 
-- Product pages and pricing pages
-- Customer case studies
-- Competitor comparison pages
-- Analyst coverage or reputable industry reporting
+### D. 社区 & 员工信号（必查，不可跳过）
 
-## Financial Stability and Restructuring
+优先平台：
+- 小红书：`[公司名] 上班` / `[公司名] 加班` / `[公司名] 工作`
+- 脉脉：公司评价页 + 匿名讨论
+- 知乎：`[公司名] 怎么样` / `[公司名] 员工`
+- V2EX：`[公司名]`
 
-- Funding announcements
-- Layoff trackers and reputable layoff coverage
-- Earnings releases, annual reports, balance-sheet commentary
-- News about shutdowns, pivots, asset sales, or hiring freezes
+若公司有显著英文社区存在：Glassdoor / Blind
 
-## Management and Organization
+无论结果如何都必须在报告中写明：平台名、是否找到内容、样本量估计。
 
-- Founder bios and executive leadership pages
-- LinkedIn profiles of leadership and recruiters
-- Interviews, podcasts, conference talks
+### E. 风险过滤（一条组合查询）
+- `[公司名] 裁员 OR 欠薪 OR 劳动仲裁 OR 被执行 OR 业务收缩`
 
-## Role-Specific Hiring Checks
+## 不查（超出范围）
 
-- Current and archived job posts
-- Similar roles on the same career page
-- Team names, reporting clues, required stack, seniority signals
-- Whether the same role is posted across many regions or re-opened repeatedly
-
-## Community Signal Checks
-
-Prioritized platforms:
-
-- 小红书
-- Hacker News
-- V2EX
-- 脉脉
-- 知乎
-
-Optional expansion:
-
-- Glassdoor
-- Reddit
-- Blind
-- Boss 直聘讨论区
-
-Look for recurring discussion on:
-
-- 加班
-- 管理风格
-- 技术债或工程文化
-- 晋升和绩效
-- 离职原因
-- 裁员和组织变动
+- 求职建议、薪资谈判技巧等通用内容
+- 是否推荐入职的主观结论
 
 ## Search Query Patterns
 
-Mix Chinese and English depending on the company:
+```
+[公司名] 融资
+[公司名] 营收 OR ARR OR GMV
+[公司名] 增速 OR 业务增长
+[公司名] 裁员 OR 欠薪 OR 劳动仲裁
+[公司名] 上班 加班（小红书）
+[公司名] 员工 怎么样（知乎）
+[公司名] 脉脉
+[company name] revenue OR ARR OR funding
+[company name] headcount OR layoffs
+[company name] Glassdoor（若有英文社区）
+```
 
-- `[公司名] 融资`
-- `[公司名] 裁员`
-- `[公司名] 劳动仲裁`
-- `[公司名] 欠薪`
-- `[公司名] 面经`
-- `[公司名] 加班`
-- `[公司名] 脉脉`
-- `[公司名] 小红书`
-- `[公司名] 知乎`
-- `[company name] layoffs`
-- `[company name] profitability`
-- `[company name] engineering culture`
-- `[company name] Glassdoor`
+## Minimum Coverage Checklist
 
-## Minimum Coverage Before Writing
+Before writing, confirm:
 
-Before finalizing the report, confirm you have checked:
-
-- at least one official source
-- at least one hiring source
-- at least one market or funding source
-- at least one community source when available
-- at least one explicit risk search, even if nothing material is found
+- [ ] 工商来源（基本情报）
+- [ ] 至少一个产品 / 商业模式来源
+- [ ] 融资状态来源
+- [ ] 至少一个成长信号来源（即便结果为空）
+- [ ] 社区平台搜索（必须明确记录搜索结果，包括"未找到"）
+- [ ] 风险过滤查询（至少一次）
